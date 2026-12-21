@@ -1,90 +1,121 @@
-<p align="center">
-  <img src="banner.png" width="100%" alt="Top Banner">
-</p>
+<div align="center">
 
-<h1 align="center">⚡ DigitalMonk ⚡</h1>
-<h3 align="center">Cybersecurity • Automation • Linux</h3>
+<img src="assets/hero.svg" width="100%" alt="Ritik Jha — Digital Monk" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=39FF14&size=30&center=true&vCenter=true&width=900&lines=Cybersecurity+Explorer;Python+Automation+Lover;Linux+Enthusiast;Breaking+Things+To+Learn" alt="Typing Animation">
-</p>
+<a href="https://digital-monk-six.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=700&color=00E5FF&center=true&vCenter=true&width=820&lines=Independent+Developer+%7C+Digital+Monk;Android+%2B+Kotlin+%2B+Jetpack+Compose;Python+%2B+Automation+%2B+Telegram+Bots;OSINT+%2B+Cybersecurity+Learning;THE+END+IS+THE+BEGINNING" alt="Typing intro" /></a>
 
----
+[![Portfolio](https://img.shields.io/badge/🌌_DIGITAL_MONK_LIVE-05040A?style=for-the-badge&logo=vercel&logoColor=00E5FF)](https://digital-monk-six.vercel.app)
+[![Telegram](https://img.shields.io/badge/Telegram-05040A?style=for-the-badge&logo=telegram&logoColor=00E5FF)](https://t.me/rkmonk_1)
+![Visitors](https://komarev.com/ghpvc/?username=mrdigitalmonk&label=VISITORS&color=6D28D9&style=for-the-badge)
 
-### 🧠 About Me
-- 🔐 **Focus:** Cybersecurity Explorer
-- 🌱 **Currently Learning:** Cybersecurity | Python Automation | Linux Internals | Networking Basics
-- 🚀 **Goals:** Always exploring new tech & building digital projects
+</div>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
-### 💻 Current Projects
-- 🛠️ DataGen
-- 👻 GhostMask
-- 🤖 Automation Scripts
+## 🧘 Who Am I
 
----
+**Ritik Jha — Digital Monk.** Independent developer from Delhi building with whatever is available: Android apps, Python automation, AI-powered tools and cybersecurity research experiments.
 
-### 🛠 Tech Stack & Tools I Use
+> *I don't believe in limitations imposed by resources. I believe in learning, experimenting and building with whatever is available.*
 
-**Languages & Core Skills:** ![Python](https://img.shields.io/badge/Python-39FF14?style=for-the-badge&logo=python&logoColor=black)
-![Linux](https://img.shields.io/badge/Linux-black?style=for-the-badge&logo=linux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-red?style=for-the-badge&logo=hackthebox&logoColor=white)
-![Automation](https://img.shields.io/badge/Automation-orange?style=for-the-badge&logo=robot&logoColor=white)
-![Networking](https://img.shields.io/badge/Networking-blue?style=for-the-badge&logo=cisco&logoColor=white)
+- 📱 Building **RD Keyboard** — AI-powered Android keyboard (Kotlin, InputMethodService, Jetpack Compose) · *in development*
+- 🐍 Python automation, Telegram bots & Telethon experiments
+- 🛡️ OSINT & cybersecurity learning — Kali Linux, Termux, authorized lab research
+- 🤖 AI integration experiments — Gemini, Groq, OpenRouter
 
-**Tools & Platforms:** ![Kali Linux](https://img.shields.io/badge/Kali_Linux-black?style=for-the-badge&logo=kali-linux&logoColor=white)
-![Termux](https://img.shields.io/badge/Termux-black?style=for-the-badge&logo=terminal&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Linux CLI](https://img.shields.io/badge/Linux_CLI-black?style=for-the-badge&logo=gnome-terminal&logoColor=white)
+<img src="assets/divider.svg" width="100%" alt="" />
 
----
+## 🔥 Digital Monk Labs
 
-### 🏆 Profile Trophies
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mrdigitalmonk&theme=radical&no-frame=true&no-bg=true&margin-w=15" alt="Trophies">
-</p>
+### 🧠 [DataGen](https://github.com/mrdigitalmonk/DataGen)
+Powerful Python data generator for creating realistic datasets for apps, testing and research.
 
----
+`Python` `Automation` `OSINT` `Termux`
 
-### 📊 Profile Stats
+</td>
+<td width="50%" valign="top">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mrdigitalmonk&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrdigitalmonk&layout=compact&theme=radical&hide_border=true" alt="Top Langs">
-</p>
+### 👻 [GhostMask](https://github.com/mrdigitalmonk/GhostMask)
+Fast URL masking tool for security research & phishing awareness.
 
----
+`Python` `Cybersecurity` `CLI` `Kali Linux`
 
-### 🐍 GitHub Activity
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" alt="Contribution Snake">
-</p>
+### ⌨️ RD Keyboard
+AI-powered Android keyboard — smart replies, email generation, text correction, custom themes.
 
----
+`Kotlin` `Jetpack Compose` `AI APIs` · *In development*
 
-### 👀 Profile Visitors
+</td>
+<td width="50%" valign="top">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mrdigitalmonk&color=39FF14&style=for-the-badge" alt="Profile Visitors">
-</p>
+### 🌌 [Digital Monk — Live](https://digital-monk-six.vercel.app)
+My interactive 3D portfolio universe: solar system, cyber lab, RD Bot, product ecosystem.
 
----
+`Three.js` `WebGL` `Psychedelic UI`
 
-### 🤝 Connect With Me
+</td>
+</tr>
+</table>
 
-<p align="center">
-  <a href="https://github.com/mrdigitalmonk"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://t.me/rkmonk_1"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-</p>
+**Also exploring:** MonkRecon (OSINT research) · TeleMonk (Telegram bots) · NeuralMonk (AI experiments) · RD Smart Worker *(concept)* · RD Calci *(prototype)*
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
-<p align="center">
-  <b>⚡ DigitalMonk | Ritik</b><br>
-  <i>⚡ Exploring • Building • Learning</i>
-</p>
+## ⚡ Tech Stack
+
+<div align="center">
+
+![Kotlin](https://img.shields.io/badge/Kotlin-05040A?style=for-the-badge&logo=kotlin&logoColor=7F52FF)
+![Android](https://img.shields.io/badge/Android-05040A?style=for-the-badge&logo=android&logoColor=C6FF00)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-05040A?style=for-the-badge&logo=jetpackcompose&logoColor=00E5FF)
+![Python](https://img.shields.io/badge/Python-05040A?style=for-the-badge&logo=python&logoColor=FFD43B)
+![JavaScript](https://img.shields.io/badge/JavaScript-05040A?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-05040A?style=for-the-badge&logo=html5&logoColor=FF2BD6)
+![CSS3](https://img.shields.io/badge/CSS3-05040A?style=for-the-badge&logo=css3&logoColor=00E5FF)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-05040A?style=for-the-badge&logo=kalilinux&logoColor=00E5FF)
+![Linux](https://img.shields.io/badge/Linux-05040A?style=for-the-badge&logo=linux&logoColor=F5F3FF)
+![Termux](https://img.shields.io/badge/Termux-05040A?style=for-the-badge&logo=gnometerminal&logoColor=C6FF00)
+![Git](https://img.shields.io/badge/Git-05040A?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-05040A?style=for-the-badge&logo=github&logoColor=F5F3FF)
+![Telegram](https://img.shields.io/badge/Telethon-05040A?style=for-the-badge&logo=telegram&logoColor=00E5FF)
+![Vercel](https://img.shields.io/badge/Vercel-05040A?style=for-the-badge&logo=vercel&logoColor=F5F3FF)
+
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 📊 Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mrdigitalmonk&show_icons=true&hide_border=true&bg_color=05040A&title_color=00E5FF&icon_color=FF2BD6&text_color=F5F3FF&ring_color=6D28D9" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrdigitalmonk&layout=compact&hide_border=true&bg_color=05040A&title_color=00E5FF&text_color=F5F3FF" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=mrdigitalmonk&hide_border=true&background=05040A&ring=FF2BD6&fire=C6FF00&currStreakLabel=00E5FF&sideLabels=F5F3FF&dates=8491A5" alt="GitHub streak" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mrdigitalmonk&bg_color=05040A&color=00E5FF&line=FF2BD6&point=C6FF00&area=true&hide_border=true" alt="Activity graph" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=mrdigitalmonk&theme=radical&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies" />
+
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<div align="center">
+
+### 🌌 THE UNIVERSE IS NOT THE LIMIT. IT IS THE PLAYGROUND.
+
+**RITIK JHA — DIGITAL MONK**
+
+[![Enter the Dimension](https://img.shields.io/badge/ENTER_THE_DIMENSION-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://digital-monk-six.vercel.app)
+
+</div>
