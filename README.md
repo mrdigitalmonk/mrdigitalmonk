@@ -6,7 +6,8 @@
 
 [![Portfolio](https://img.shields.io/badge/🌌_DIGITAL_MONK_LIVE-05040A?style=for-the-badge&logo=vercel&logoColor=00E5FF)](https://digital-monk-six.vercel.app)
 [![Telegram](https://img.shields.io/badge/Telegram-05040A?style=for-the-badge&logo=telegram&logoColor=00E5FF)](https://t.me/rkmonk_1)
-![Visitors](https://komarev.com/ghpvc/?username=mrdigitalmonk&label=VISITORS&color=6D28D9&style=for-the-badge)
+![Visitors](https://komarev.com/ghpvc/?username=mrdigitalmonk&label=PROFILE%20VIEWS&color=6D28D9&style=for-the-badge)
+![Total Stars](https://img.shields.io/github/stars/mrdigitalmonk?style=for-the-badge&color=C6FF00&label=Total%20Stars&labelColor=05040A)
 ![Followers](https://img.shields.io/github/followers/mrdigitalmonk?style=for-the-badge&color=FF2BD6&labelColor=05040A)
 
 </div>
@@ -100,6 +101,17 @@ My interactive 3D portfolio universe: fiery solar system, cyber intelligence lab
 </tr>
 </table>
 
+### 🚀 Live Products
+
+[![MONK DTC TRACK](https://img.shields.io/badge/🚌_MONK_DTC_TRACK-LIVE-00E5FF?style=for-the-badge&labelColor=05040A)](https://monk-dtc-track.vercel.app)
+[![Stars](https://img.shields.io/github/stars/mrdigitalmonk/Monk-DTC-Track?style=for-the-badge&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/Monk-DTC-Track)
+[![MonkBills](https://img.shields.io/badge/🧾_MonkBills-LIVE-FF2BD6?style=for-the-badge&labelColor=05040A)](https://monk-bills.vercel.app)
+[![Stars](https://img.shields.io/github/stars/mrdigitalmonk/MonkBilling?style=for-the-badge&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/MonkBilling)
+[![MonkQR](https://img.shields.io/badge/🔳_MonkQR-LIVE-6D28D9?style=for-the-badge&labelColor=05040A)](https://monk-qr.vercel.app)
+[![Stars](https://img.shields.io/github/stars/mrdigitalmonk/Monk-QR?style=for-the-badge&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/Monk-QR)
+[![MONK OS](https://img.shields.io/badge/🐧_MONK_OS-LIVE-C6FF00?style=for-the-badge&labelColor=05040A)](https://monk-os-eight.vercel.app)
+[![Stars](https://img.shields.io/github/stars/mrdigitalmonk/Monk-OS?style=for-the-badge&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/Monk-OS)
+
 **Also exploring:** ⌨️ RD Keyboard *(in development)* · 🛰️ MonkRecon (OSINT research) · 🤖 TeleMonk (Telegram bots) · 🧠 NeuralMonk (AI experiments) · 👷 RD Smart Worker *(concept)* · 🧮 RD Calci *(prototype)*
 
 <img src="assets/divider.svg" width="100%" alt="" />
@@ -138,10 +150,6 @@ My interactive 3D portfolio universe: fiery solar system, cyber intelligence lab
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrdigitalmonk&layout=compact&hide_border=true&bg_color=05040A&title_color=00E5FF&text_color=F5F3FF" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=mrdigitalmonk&hide_border=true&background=05040A&ring=FF2BD6&fire=C6FF00&currStreakLabel=00E5FF&sideLabels=F5F3FF&dates=8491A5" alt="GitHub streak" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mrdigitalmonk&bg_color=05040A&color=00E5FF&line=FF2BD6&point=C6FF00&area=true&hide_border=true" alt="Activity graph" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=mrdigitalmonk&theme=radical&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies" />
 
 </div>
 
