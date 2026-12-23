@@ -4,11 +4,11 @@
 
 <a href="https://digital-monk-six.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=700&color=00E5FF&center=true&vCenter=true&width=820&lines=Independent+Developer+%7C+Digital+Monk;Android+%2B+Kotlin+%2B+Jetpack+Compose;Python+%2B+Automation+%2B+Telegram+Bots;OSINT+%2B+Cybersecurity+Learning;THE+END+IS+THE+BEGINNING" alt="Typing intro" /></a>
 
-[![Portfolio](https://img.shields.io/badge/🌌_DIGITAL_MONK_LIVE-05040A?style=for-the-badge&logo=vercel&logoColor=00E5FF)](https://digital-monk-six.vercel.app)
-[![Telegram](https://img.shields.io/badge/Telegram-05040A?style=for-the-badge&logo=telegram&logoColor=00E5FF)](https://t.me/rkmonk_1)
-![Visitors](https://komarev.com/ghpvc/?username=mrdigitalmonk&label=PROFILE%20VIEWS&color=6D28D9&style=for-the-badge)
-![Total Stars](https://img.shields.io/github/stars/mrdigitalmonk?style=for-the-badge&color=C6FF00&label=Total%20Stars&labelColor=05040A)
-![Followers](https://img.shields.io/github/followers/mrdigitalmonk?style=for-the-badge&color=FF2BD6&labelColor=05040A)
+<a href="https://digital-monk-six.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%8C%8C_DIGITAL_MONK_LIVE-05040A?style=for-the-badge&logo=vercel&logoColor=00E5FF" alt="Portfolio" /></a>
+<a href="https://t.me/rkmonk_1"><img src="https://img.shields.io/badge/Telegram-05040A?style=for-the-badge&logo=telegram&logoColor=00E5FF" alt="Telegram" /></a>
+<img src="https://komarev.com/ghpvc/?username=mrdigitalmonk&label=PROFILE%20VIEWS&color=6D28D9&style=for-the-badge" alt="Visitors" />
+<img src="https://img.shields.io/github/stars/mrdigitalmonk?style=for-the-badge&color=C6FF00&label=Total%20Stars&labelColor=05040A" alt="Total Stars" />
+<img src="https://img.shields.io/github/followers/mrdigitalmonk?style=for-the-badge&color=FF2BD6&labelColor=05040A" alt="Followers" />
 
 </div>
 
@@ -24,29 +24,24 @@
 >
 > **LIMITATIONS ARE JUST ANOTHER REASON TO CREATE SOMETHING DIFFERENT.**
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### 📱 Building Now
-- 🚌 **MONK DTC TRACK** — live Delhi bus tracking on satellite map · *live*
-- 🧾 **MonkBills** — GST billing for small shops · *live*
-- 🔳 **MonkQR** — UPI QR poster maker · *live*
-- 🐧 **MONK OS** — real Linux in your browser · *live*
-- 👻 **GhostFrame** — file integrity & metadata inspector CLI · *open source*
 
-</td>
-<td width="50%" valign="top">
+<img src="assets/building-now.svg" width="100%" alt="Building Now — live Digital Monk products" />
+
+- 🚌 **MONK DTC TRACK** — live Delhi bus tracking on satellite map · *live* <a href="https://monk-dtc-track.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A" alt="Open Live" /></a>
+- 🧾 **MonkBills** — GST billing for small shops · *live* <a href="https://monk-bills.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A" alt="Open Live" /></a>
+- 🔳 **MonkQR** — UPI QR poster maker · *live* <a href="https://monk-qr.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A" alt="Open Live" /></a>
+- 🐧 **MONK OS** — real Linux in your browser · *live* <a href="https://monk-os-eight.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A" alt="Open Live" /></a>
+- 👻 **GhostFrame** — file integrity & metadata inspector CLI · *open source* <a href="https://github.com/mrdigitalmonk/Monk-Ghost-Frame"><img src="https://img.shields.io/github/stars/mrdigitalmonk/Monk-Ghost-Frame?style=flat-square&color=C6FF00&labelColor=05040A" alt="Stars" /></a>
 
 ### 🔭 Exploring
-- 🐍 Python automation, Telegram bots & Telethon
-- 🛡️ OSINT & cybersecurity learning — Kali Linux, Termux, authorized lab research
-- 🤖 AI integration — Gemini, Groq, OpenRouter
-- ⚙️ Digital systems, documentation & automation workflows
 
-</td>
-</tr>
-</table>
+<img src="assets/exploring.svg" width="100%" alt="Exploring — Python, OSINT, cybersecurity and AI" />
+
+- 🐍 **Python automation** — Telegram bots & Telethon
+- 🛡️ **OSINT & cybersecurity learning** — Kali Linux, Termux, authorized lab research
+- 🤖 **AI integration** — Gemini, Groq, OpenRouter
+- ⚙️ **Digital systems** — documentation & automation workflows
 
 <img src="assets/terminal.svg" width="100%" alt="Digital Monk terminal live preview" />
 
@@ -65,8 +60,8 @@ Live Delhi DTC bus tracking — satellite map, real-road route, next-stop arriva
 
 `Live Tracking` `Satellite Map` `Delhi`
 
-[![Live](https://img.shields.io/badge/▶_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A)](https://monk-dtc-track.vercel.app)
-[![Stars](https://img.shields.io/github/stars/mrdigitalmonk/Monk-DTC-Track?style=flat-square&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/Monk-DTC-Track)
+<a href="https://monk-dtc-track.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A" alt="Live" /></a>
+<a href="https://github.com/mrdigitalmonk/Monk-DTC-Track"><img src="https://img.shields.io/github/stars/mrdigitalmonk/Monk-DTC-Track?style=flat-square&color=C6FF00&labelColor=05040A" alt="Stars" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -76,8 +71,8 @@ GST billing for small shops — professional invoices, UPI QR, PDF download and 
 
 `GST Billing` `Invoice` `UPI QR`
 
-[![Live](https://img.shields.io/badge/▶_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A)](https://monk-bills.vercel.app)
-[![Stars](https://img.shields.io/github/stars/mrdigitalmonk/MonkBilling?style=flat-square&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/MonkBilling)
+<a href="https://monk-bills.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A" alt="Live" /></a>
+<a href="https://github.com/mrdigitalmonk/MonkBilling"><img src="https://img.shields.io/github/stars/mrdigitalmonk/MonkBilling?style=flat-square&color=C6FF00&labelColor=05040A" alt="Stars" /></a>
 
 </td>
 </tr>
@@ -89,8 +84,8 @@ UPI QR poster maker — themed payment posters for shops and creators, ready to 
 
 `UPI` `QR Poster` `Payments`
 
-[![Live](https://img.shields.io/badge/▶_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A)](https://monk-qr.vercel.app)
-[![Stars](https://img.shields.io/github/stars/mrdigitalmonk/Monk-QR?style=flat-square&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/Monk-QR)
+<a href="https://monk-qr.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A" alt="Live" /></a>
+<a href="https://github.com/mrdigitalmonk/Monk-QR"><img src="https://img.shields.io/github/stars/mrdigitalmonk/Monk-QR?style=flat-square&color=C6FF00&labelColor=05040A" alt="Stars" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -100,8 +95,8 @@ Real Linux in your browser — kernel 6.8 + BusyBox shell running live, no insta
 
 `Linux` `WebAssembly` `Terminal`
 
-[![Live](https://img.shields.io/badge/▶_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A)](https://monk-os-eight.vercel.app)
-[![Stars](https://img.shields.io/github/stars/mrdigitalmonk/Monk-OS?style=flat-square&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/Monk-OS)
+<a href="https://monk-os-eight.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A" alt="Live" /></a>
+<a href="https://github.com/mrdigitalmonk/Monk-OS"><img src="https://img.shields.io/github/stars/mrdigitalmonk/Monk-OS?style=flat-square&color=C6FF00&labelColor=05040A" alt="Stars" /></a>
 
 </td>
 </tr>
@@ -113,7 +108,7 @@ File integrity & metadata inspector — SHA-256 hashing, magic-byte signature ch
 
 `Python` `CLI` `Open Source` `MIT`
 
-[![Stars](https://img.shields.io/github/stars/mrdigitalmonk/Monk-Ghost-Frame?style=flat-square&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/Monk-Ghost-Frame)
+<a href="https://github.com/mrdigitalmonk/Monk-Ghost-Frame"><img src="https://img.shields.io/github/stars/mrdigitalmonk/Monk-Ghost-Frame?style=flat-square&color=C6FF00&labelColor=05040A" alt="Stars" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -123,7 +118,7 @@ My interactive 3D portfolio universe: fiery solar system, cyber intelligence lab
 
 `Three.js` `WebGL` `Psychedelic UI`
 
-[![Live](https://img.shields.io/badge/LIVE-digital--monk--six.vercel.app-6D28D9?style=flat-square&labelColor=05040A)](https://digital-monk-six.vercel.app)
+<a href="https://digital-monk-six.vercel.app"><img src="https://img.shields.io/badge/LIVE-digital--monk--six.vercel.app-6D28D9?style=flat-square&labelColor=05040A" alt="Live" /></a>
 
 </td>
 </tr>
@@ -132,24 +127,36 @@ My interactive 3D portfolio universe: fiery solar system, cyber intelligence lab
 ### 🚀 Live Products
 
 - 🚌 **MONK DTC TRACK** — Live Delhi bus tracking, satellite map, next-stop time
-  <p align="center"><a href="https://monk-dtc-track.vercel.app"><img src="assets/product-dtc.svg" width="100%" alt="MONK DTC TRACK — live"/></a></p>
-  [![Open Live](https://img.shields.io/badge/▶_OPEN_LIVE-16a34a?style=for-the-badge&labelColor=05040A)](https://monk-dtc-track.vercel.app)
-  [![Stars](https://img.shields.io/github/stars/mrdigitalmonk/Monk-DTC-Track?style=for-the-badge&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/Monk-DTC-Track)
+
+<p align="center"><a href="https://monk-dtc-track.vercel.app"><img src="assets/product-dtc.svg" width="100%" alt="MONK DTC TRACK — live"/></a></p>
+<p align="center">
+<a href="https://monk-dtc-track.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6_OPEN_LIVE-16a34a?style=for-the-badge&labelColor=05040A" alt="Open Live" /></a>
+<a href="https://github.com/mrdigitalmonk/Monk-DTC-Track"><img src="https://img.shields.io/github/stars/mrdigitalmonk/Monk-DTC-Track?style=for-the-badge&color=C6FF00&labelColor=05040A" alt="Stars" /></a>
+</p>
 
 - 🧾 **MonkBills** — GST billing for small shops, invoice, UPI QR, PDF
-  <p align="center"><a href="https://monk-bills.vercel.app"><img src="assets/product-bills.svg" width="100%" alt="MonkBills — live"/></a></p>
-  [![Open Live](https://img.shields.io/badge/▶_OPEN_LIVE-16a34a?style=for-the-badge&labelColor=05040A)](https://monk-bills.vercel.app)
-  [![Stars](https://img.shields.io/github/stars/mrdigitalmonk/MonkBilling?style=for-the-badge&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/MonkBilling)
+
+<p align="center"><a href="https://monk-bills.vercel.app"><img src="assets/product-bills.svg" width="100%" alt="MonkBills — live"/></a></p>
+<p align="center">
+<a href="https://monk-bills.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6_OPEN_LIVE-16a34a?style=for-the-badge&labelColor=05040A" alt="Open Live" /></a>
+<a href="https://github.com/mrdigitalmonk/MonkBilling"><img src="https://img.shields.io/github/stars/mrdigitalmonk/MonkBilling?style=for-the-badge&color=C6FF00&labelColor=05040A" alt="Stars" /></a>
+</p>
 
 - 🔳 **MonkQR** — UPI QR poster maker, download, share, print
-  <p align="center"><a href="https://monk-qr.vercel.app"><img src="assets/product-qr.svg" width="100%" alt="MonkQR — live"/></a></p>
-  [![Open Live](https://img.shields.io/badge/▶_OPEN_LIVE-16a34a?style=for-the-badge&labelColor=05040A)](https://monk-qr.vercel.app)
-  [![Stars](https://img.shields.io/github/stars/mrdigitalmonk/Monk-QR?style=for-the-badge&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/Monk-QR)
+
+<p align="center"><a href="https://monk-qr.vercel.app"><img src="assets/product-qr.svg" width="100%" alt="MonkQR — live"/></a></p>
+<p align="center">
+<a href="https://monk-qr.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6_OPEN_LIVE-16a34a?style=for-the-badge&labelColor=05040A" alt="Open Live" /></a>
+<a href="https://github.com/mrdigitalmonk/Monk-QR"><img src="https://img.shields.io/github/stars/mrdigitalmonk/Monk-QR?style=for-the-badge&color=C6FF00&labelColor=05040A" alt="Stars" /></a>
+</p>
 
 - 🐧 **MONK OS** — Real Linux in your browser, kernel 6.8, BusyBox shell
-  <p align="center"><a href="https://monk-os-eight.vercel.app"><img src="assets/product-os.svg" width="100%" alt="MONK OS — live"/></a></p>
-  [![Open Live](https://img.shields.io/badge/▶_OPEN_LIVE-16a34a?style=for-the-badge&labelColor=05040A)](https://monk-os-eight.vercel.app)
-  [![Stars](https://img.shields.io/github/stars/mrdigitalmonk/Monk-OS?style=for-the-badge&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/Monk-OS)
+
+<p align="center"><a href="https://monk-os-eight.vercel.app"><img src="assets/product-os.svg" width="100%" alt="MONK OS — live"/></a></p>
+<p align="center">
+<a href="https://monk-os-eight.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6_OPEN_LIVE-16a34a?style=for-the-badge&labelColor=05040A" alt="Open Live" /></a>
+<a href="https://github.com/mrdigitalmonk/Monk-OS"><img src="https://img.shields.io/github/stars/mrdigitalmonk/Monk-OS?style=for-the-badge&color=C6FF00&labelColor=05040A" alt="Stars" /></a>
+</p>
 
 **Also exploring:** ⌨️ RD Keyboard *(in development)* · 🧠 DataGen · 🎭 GhostMask · 🛰️ MonkRecon (OSINT research) · 🤖 TeleMonk (Telegram bots)
 
@@ -161,21 +168,21 @@ My interactive 3D portfolio universe: fiery solar system, cyber intelligence lab
 
 <div align="center">
 
-![Kotlin](https://img.shields.io/badge/Kotlin-05040A?style=for-the-badge&logo=kotlin&logoColor=7F52FF)
-![Android](https://img.shields.io/badge/Android-05040A?style=for-the-badge&logo=android&logoColor=C6FF00)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-05040A?style=for-the-badge&logo=jetpackcompose&logoColor=00E5FF)
-![Python](https://img.shields.io/badge/Python-05040A?style=for-the-badge&logo=python&logoColor=FFD43B)
-![JavaScript](https://img.shields.io/badge/JavaScript-05040A?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-05040A?style=for-the-badge&logo=html5&logoColor=FF2BD6)
-![CSS3](https://img.shields.io/badge/CSS3-05040A?style=for-the-badge&logo=css3&logoColor=00E5FF)
-![Three.js](https://img.shields.io/badge/Three.js-05040A?style=for-the-badge&logo=threedotjs&logoColor=F5F3FF)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-05040A?style=for-the-badge&logo=kalilinux&logoColor=00E5FF)
-![Linux](https://img.shields.io/badge/Linux-05040A?style=for-the-badge&logo=linux&logoColor=F5F3FF)
-![Termux](https://img.shields.io/badge/Termux-05040A?style=for-the-badge&logo=gnometerminal&logoColor=C6FF00)
-![Git](https://img.shields.io/badge/Git-05040A?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-05040A?style=for-the-badge&logo=github&logoColor=F5F3FF)
-![Telethon](https://img.shields.io/badge/Telethon-05040A?style=for-the-badge&logo=telegram&logoColor=00E5FF)
-![Vercel](https://img.shields.io/badge/Vercel-05040A?style=for-the-badge&logo=vercel&logoColor=F5F3FF)
+<img src="https://img.shields.io/badge/Kotlin-05040A?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
+<img src="https://img.shields.io/badge/Android-05040A?style=for-the-badge&logo=android&logoColor=C6FF00" alt="Android" />
+<img src="https://img.shields.io/badge/Jetpack_Compose-05040A?style=for-the-badge&logo=jetpackcompose&logoColor=00E5FF" alt="Jetpack Compose" />
+<img src="https://img.shields.io/badge/Python-05040A?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
+<img src="https://img.shields.io/badge/JavaScript-05040A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+<img src="https://img.shields.io/badge/HTML5-05040A?style=for-the-badge&logo=html5&logoColor=FF2BD6" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-05040A?style=for-the-badge&logo=css3&logoColor=00E5FF" alt="CSS3" />
+<img src="https://img.shields.io/badge/Three.js-05040A?style=for-the-badge&logo=threedotjs&logoColor=F5F3FF" alt="Three.js" />
+<img src="https://img.shields.io/badge/Kali_Linux-05040A?style=for-the-badge&logo=kalilinux&logoColor=00E5FF" alt="Kali Linux" />
+<img src="https://img.shields.io/badge/Linux-05040A?style=for-the-badge&logo=linux&logoColor=F5F3FF" alt="Linux" />
+<img src="https://img.shields.io/badge/Termux-05040A?style=for-the-badge&logo=gnometerminal&logoColor=C6FF00" alt="Termux" />
+<img src="https://img.shields.io/badge/Git-05040A?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-05040A?style=for-the-badge&logo=github&logoColor=F5F3FF" alt="GitHub" />
+<img src="https://img.shields.io/badge/Telethon-05040A?style=for-the-badge&logo=telegram&logoColor=00E5FF" alt="Telethon" />
+<img src="https://img.shields.io/badge/Vercel-05040A?style=for-the-badge&logo=vercel&logoColor=F5F3FF" alt="Vercel" />
 
 </div>
 
@@ -214,8 +221,8 @@ independent software development & experimentation  ←  YOU ARE HERE
 
 <div align="center">
 
-[![Enter the Dimension](https://img.shields.io/badge/ENTER_THE_DIMENSION-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://digital-monk-six.vercel.app)
-[![Telegram](https://img.shields.io/badge/TELEGRAM-05040A?style=for-the-badge&logo=telegram&logoColor=00E5FF)](https://t.me/rkmonk_1)
+<a href="https://digital-monk-six.vercel.app"><img src="https://img.shields.io/badge/ENTER_THE_DIMENSION-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Enter the Dimension" /></a>
+<a href="https://t.me/rkmonk_1"><img src="https://img.shields.io/badge/TELEGRAM-05040A?style=for-the-badge&logo=telegram&logoColor=00E5FF" alt="Telegram" /></a>
 
 **THINK BEYOND. BUILD WITHOUT LIMITS.**
 
