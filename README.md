@@ -35,11 +35,11 @@
 
 | Product | What it does | Open |
 |:--------|:-------------|:----:|
-| 🚌 **MONK DTC TRACK** | Live Delhi bus tracking on satellite map | <a href="https://monk-dtc-track.vercel.app"><img loading="lazy" decoding="async" src="assets/badges/open-live-16a34a-flat.svg" alt="Open Live" /></a> |
-| 🧾 **MonkBills** | GST billing for small shops | <a href="https://monk-bills.vercel.app"><img loading="lazy" decoding="async" src="assets/badges/open-live-16a34a-flat.svg" alt="Open Live" /></a> |
-| 🔳 **MonkQR** | UPI QR poster maker | <a href="https://monk-qr.vercel.app"><img loading="lazy" decoding="async" src="assets/badges/open-live-16a34a-flat.svg" alt="Open Live" /></a> |
-| 🐧 **MONK OS** | Real Linux in your browser | <a href="https://monk-os-eight.vercel.app"><img loading="lazy" decoding="async" src="assets/badges/open-live-16a34a-flat.svg" alt="Open Live" /></a> |
-| 👻 **GhostFrame** | File integrity & metadata inspector CLI | <a href="https://github.com/mrdigitalmonk/Monk-Ghost-Frame"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/mrdigitalmonk/Monk-Ghost-Frame?style=flat-square&color=C6FF00&labelColor=05040A&cacheSeconds=3600" alt="Stars" /></a> |
+| 🚌 **MONK DTC TRACK** | Live Delhi bus tracking on satellite map | <a href="https://monk-dtc-track.vercel.app"><img loading="lazy" decoding="async" width="150" src="assets/badges/open-live-16a34a-ftb.svg" alt="Open Live" /></a> |
+| 🧾 **MonkBills** | GST billing for small shops | <a href="https://monk-bills.vercel.app"><img loading="lazy" decoding="async" width="150" src="assets/badges/open-live-16a34a-ftb.svg" alt="Open Live" /></a> |
+| 🔳 **MonkQR** | UPI QR poster maker | <a href="https://monk-qr.vercel.app"><img loading="lazy" decoding="async" width="150" src="assets/badges/open-live-16a34a-ftb.svg" alt="Open Live" /></a> |
+| 🐧 **MONK OS** | Real Linux in your browser | <a href="https://monk-os-eight.vercel.app"><img loading="lazy" decoding="async" width="150" src="assets/badges/open-live-16a34a-ftb.svg" alt="Open Live" /></a> |
+| 👻 **GhostFrame** | File integrity & metadata inspector CLI | <a href="https://github.com/mrdigitalmonk/Monk-Ghost-Frame"><img width="110" loading="lazy" decoding="async" src="https://img.shields.io/github/stars/mrdigitalmonk/Monk-Ghost-Frame?style=flat-square&color=C6FF00&labelColor=05040A&cacheSeconds=3600" alt="Stars" /></a> |
 
 ### 🔭 Exploring
 
@@ -207,6 +207,10 @@ My interactive 3D portfolio universe: fiery solar system, cyber intelligence lab
 <img loading="lazy" decoding="async" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrdigitalmonk&layout=compact&hide_border=true&bg_color=05040A&title_color=00E5FF&text_color=F5F3FF&cache_seconds=43200" alt="Top languages" />
 
 <img loading="lazy" decoding="async" src="https://streak-stats.demolab.com?user=mrdigitalmonk&hide_border=true&background=05040A&ring=FF2BD6&fire=C6FF00&currStreakLabel=00E5FF&sideLabels=F5F3FF&dates=8491A5" alt="GitHub streak" />
+
+<img loading="lazy" decoding="async" src="https://github-trophies.vercel.app/?username=mrdigitalmonk&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub trophies" />
+
+<img loading="lazy" decoding="async" width="100%" src="https://ghchart.rshah.org/00E5FF/mrdigitalmonk" alt="Contribution activity graph" />
 
 </div>
 
