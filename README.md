@@ -4,11 +4,16 @@
 
 <a href="https://digital-monk-six.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=700&color=00E5FF&center=true&vCenter=true&width=820&lines=Independent+Developer+%7C+Digital+Monk;Android+%2B+Kotlin+%2B+Jetpack+Compose;Python+%2B+Automation+%2B+Telegram+Bots;OSINT+%2B+Cybersecurity+Learning;THE+END+IS+THE+BEGINNING" alt="Typing intro" /></a>
 
+<p align="center">
 <a href="https://digital-monk-six.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%8C%8C_DIGITAL_MONK_LIVE-05040A?style=for-the-badge&logo=vercel&logoColor=00E5FF" alt="Portfolio" /></a>
 <a href="https://t.me/rkmonk_1"><img src="https://img.shields.io/badge/Telegram-05040A?style=for-the-badge&logo=telegram&logoColor=00E5FF" alt="Telegram" /></a>
-<img src="https://komarev.com/ghpvc/?username=mrdigitalmonk&label=PROFILE%20VIEWS&color=6D28D9&style=for-the-badge" alt="Visitors" />
+</p>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=mrdigitalmonk&label=PROFILE%20VIEWS&color=6D28D9&style=for-the-badge" alt="Profile Views" />
 <img src="https://img.shields.io/github/stars/mrdigitalmonk?style=for-the-badge&color=C6FF00&label=Total%20Stars&labelColor=05040A" alt="Total Stars" />
 <img src="https://img.shields.io/github/followers/mrdigitalmonk?style=for-the-badge&color=FF2BD6&labelColor=05040A" alt="Followers" />
+</p>
 
 </div>
 
@@ -28,20 +33,24 @@
 
 <img src="assets/building-now.svg" width="100%" alt="Building Now — live Digital Monk products" />
 
-- 🚌 **MONK DTC TRACK** — live Delhi bus tracking on satellite map · *live* <a href="https://monk-dtc-track.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A" alt="Open Live" /></a>
-- 🧾 **MonkBills** — GST billing for small shops · *live* <a href="https://monk-bills.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A" alt="Open Live" /></a>
-- 🔳 **MonkQR** — UPI QR poster maker · *live* <a href="https://monk-qr.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A" alt="Open Live" /></a>
-- 🐧 **MONK OS** — real Linux in your browser · *live* <a href="https://monk-os-eight.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A" alt="Open Live" /></a>
-- 👻 **GhostFrame** — file integrity & metadata inspector CLI · *open source* <a href="https://github.com/mrdigitalmonk/Monk-Ghost-Frame"><img src="https://img.shields.io/github/stars/mrdigitalmonk/Monk-Ghost-Frame?style=flat-square&color=C6FF00&labelColor=05040A" alt="Stars" /></a>
+| Product | What it does | Open |
+|:--------|:-------------|:----:|
+| 🚌 **MONK DTC TRACK** | Live Delhi bus tracking on satellite map | <a href="https://monk-dtc-track.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A" alt="Open Live" /></a> |
+| 🧾 **MonkBills** | GST billing for small shops | <a href="https://monk-bills.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A" alt="Open Live" /></a> |
+| 🔳 **MonkQR** | UPI QR poster maker | <a href="https://monk-qr.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A" alt="Open Live" /></a> |
+| 🐧 **MONK OS** | Real Linux in your browser | <a href="https://monk-os-eight.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A" alt="Open Live" /></a> |
+| 👻 **GhostFrame** | File integrity & metadata inspector CLI | <a href="https://github.com/mrdigitalmonk/Monk-Ghost-Frame"><img src="https://img.shields.io/github/stars/mrdigitalmonk/Monk-Ghost-Frame?style=flat-square&color=C6FF00&labelColor=05040A" alt="Stars" /></a> |
 
 ### 🔭 Exploring
 
 <img src="assets/exploring.svg" width="100%" alt="Exploring — Python, OSINT, cybersecurity and AI" />
 
-- 🐍 **Python automation** — Telegram bots & Telethon
-- 🛡️ **OSINT & cybersecurity learning** — Kali Linux, Termux, authorized lab research
-- 🤖 **AI integration** — Gemini, Groq, OpenRouter
-- ⚙️ **Digital systems** — documentation & automation workflows
+| Area | Focus |
+|:-----|:------|
+| 🐍 **Python automation** | Telegram bots & Telethon |
+| 🛡️ **OSINT & cybersecurity** | Kali Linux, Termux, authorized lab research |
+| 🤖 **AI integration** | Gemini, Groq, OpenRouter |
+| ⚙️ **Digital systems** | Documentation & automation workflows |
 
 <img src="assets/terminal.svg" width="100%" alt="Digital Monk terminal live preview" />
 
