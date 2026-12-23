@@ -29,9 +29,11 @@
 <td width="50%" valign="top">
 
 ### 📱 Building Now
-- ⌨️ **RD Keyboard** — AI-powered Android keyboard (Kotlin, InputMethodService, Jetpack Compose) · *in development*
-- 👻 **GhostFrame** — file integrity & metadata inspector CLI · *open source, live*
-- 🌌 **Digital Monk** — interactive 3D portfolio universe · *live*
+- 🚌 **MONK DTC TRACK** — live Delhi bus tracking on satellite map · *live*
+- 🧾 **MonkBills** — GST billing for small shops · *live*
+- 🔳 **MonkQR** — UPI QR poster maker · *live*
+- 🐧 **MONK OS** — real Linux in your browser · *live*
+- 👻 **GhostFrame** — file integrity & metadata inspector CLI · *open source*
 
 </td>
 <td width="50%" valign="top">
@@ -58,34 +60,60 @@
 <tr>
 <td width="50%" valign="top">
 
-### 👻 [GhostFrame](https://github.com/mrdigitalmonk/Monk-Ghost-Frame)
-File integrity & metadata inspector — SHA-256 hashing, magic-byte signature check, duplicate finder. Local, offline, zero dependencies, MIT licensed.
+### 🚌 [MONK DTC TRACK](https://monk-dtc-track.vercel.app)
+Live Delhi DTC bus tracking — satellite map, real-road route, next-stop arrival time, nearby stands and Explore Map with live buses across Delhi.
 
-`Python` `CLI` `Open Source` `MIT`
+`Live Tracking` `Satellite Map` `Delhi`
 
-[![Stars](https://img.shields.io/github/stars/mrdigitalmonk/Monk-Ghost-Frame?style=flat-square&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/Monk-Ghost-Frame)
+[![Live](https://img.shields.io/badge/▶_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A)](https://monk-dtc-track.vercel.app)
+[![Stars](https://img.shields.io/github/stars/mrdigitalmonk/Monk-DTC-Track?style=flat-square&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/Monk-DTC-Track)
 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 [DataGen](https://github.com/mrdigitalmonk/DataGen)
-Powerful Python data generator for creating realistic datasets for apps, testing and research.
+### 🧾 [MonkBills](https://monk-bills.vercel.app)
+GST billing for small shops — professional invoices, UPI QR, PDF download and WhatsApp share. Free, no install.
 
-`Python` `Automation` `OSINT` `Termux`
+`GST Billing` `Invoice` `UPI QR`
 
-[![Stars](https://img.shields.io/github/stars/mrdigitalmonk/DataGen?style=flat-square&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/DataGen)
+[![Live](https://img.shields.io/badge/▶_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A)](https://monk-bills.vercel.app)
+[![Stars](https://img.shields.io/github/stars/mrdigitalmonk/MonkBilling?style=flat-square&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/MonkBilling)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🎭 [GhostMask](https://github.com/mrdigitalmonk/GhostMask)
-Fast URL masking tool for security research & phishing awareness.
+### 🔳 [MonkQR](https://monk-qr.vercel.app)
+UPI QR poster maker — themed payment posters for shops and creators, ready to download, share and print.
 
-`Python` `Cybersecurity` `CLI` `Kali Linux`
+`UPI` `QR Poster` `Payments`
 
-[![Stars](https://img.shields.io/github/stars/mrdigitalmonk/GhostMask?style=flat-square&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/GhostMask)
+[![Live](https://img.shields.io/badge/▶_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A)](https://monk-qr.vercel.app)
+[![Stars](https://img.shields.io/github/stars/mrdigitalmonk/Monk-QR?style=flat-square&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/Monk-QR)
+
+</td>
+<td width="50%" valign="top">
+
+### 🐧 [MONK OS](https://monk-os-eight.vercel.app)
+Real Linux in your browser — kernel 6.8 + BusyBox shell running live, no install, straight from the link.
+
+`Linux` `WebAssembly` `Terminal`
+
+[![Live](https://img.shields.io/badge/▶_OPEN_LIVE-16a34a?style=flat-square&labelColor=05040A)](https://monk-os-eight.vercel.app)
+[![Stars](https://img.shields.io/github/stars/mrdigitalmonk/Monk-OS?style=flat-square&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/Monk-OS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 👻 [GhostFrame](https://github.com/mrdigitalmonk/Monk-Ghost-Frame)
+File integrity & metadata inspector — SHA-256 hashing, magic-byte signature check. Local, offline, zero dependencies, MIT licensed.
+
+`Python` `CLI` `Open Source` `MIT`
+
+[![Stars](https://img.shields.io/github/stars/mrdigitalmonk/Monk-Ghost-Frame?style=flat-square&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/Monk-Ghost-Frame)
 
 </td>
 <td width="50%" valign="top">
@@ -103,16 +131,27 @@ My interactive 3D portfolio universe: fiery solar system, cyber intelligence lab
 
 ### 🚀 Live Products
 
-[![MONK DTC TRACK](https://img.shields.io/badge/🚌_MONK_DTC_TRACK-LIVE-00E5FF?style=for-the-badge&labelColor=05040A)](https://monk-dtc-track.vercel.app)
-[![Stars](https://img.shields.io/github/stars/mrdigitalmonk/Monk-DTC-Track?style=for-the-badge&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/Monk-DTC-Track)
-[![MonkBills](https://img.shields.io/badge/🧾_MonkBills-LIVE-FF2BD6?style=for-the-badge&labelColor=05040A)](https://monk-bills.vercel.app)
-[![Stars](https://img.shields.io/github/stars/mrdigitalmonk/MonkBilling?style=for-the-badge&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/MonkBilling)
-[![MonkQR](https://img.shields.io/badge/🔳_MonkQR-LIVE-6D28D9?style=for-the-badge&labelColor=05040A)](https://monk-qr.vercel.app)
-[![Stars](https://img.shields.io/github/stars/mrdigitalmonk/Monk-QR?style=for-the-badge&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/Monk-QR)
-[![MONK OS](https://img.shields.io/badge/🐧_MONK_OS-LIVE-C6FF00?style=for-the-badge&labelColor=05040A)](https://monk-os-eight.vercel.app)
-[![Stars](https://img.shields.io/github/stars/mrdigitalmonk/Monk-OS?style=for-the-badge&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/Monk-OS)
+- 🚌 **MONK DTC TRACK** — Live Delhi bus tracking, satellite map, next-stop time
+  <p align="center"><a href="https://monk-dtc-track.vercel.app"><img src="assets/product-dtc.svg" width="100%" alt="MONK DTC TRACK — live"/></a></p>
+  [![Open Live](https://img.shields.io/badge/▶_OPEN_LIVE-16a34a?style=for-the-badge&labelColor=05040A)](https://monk-dtc-track.vercel.app)
+  [![Stars](https://img.shields.io/github/stars/mrdigitalmonk/Monk-DTC-Track?style=for-the-badge&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/Monk-DTC-Track)
 
-**Also exploring:** ⌨️ RD Keyboard *(in development)* · 🛰️ MonkRecon (OSINT research) · 🤖 TeleMonk (Telegram bots) · 🧠 NeuralMonk (AI experiments) · 👷 RD Smart Worker *(concept)* · 🧮 RD Calci *(prototype)*
+- 🧾 **MonkBills** — GST billing for small shops, invoice, UPI QR, PDF
+  <p align="center"><a href="https://monk-bills.vercel.app"><img src="assets/product-bills.svg" width="100%" alt="MonkBills — live"/></a></p>
+  [![Open Live](https://img.shields.io/badge/▶_OPEN_LIVE-16a34a?style=for-the-badge&labelColor=05040A)](https://monk-bills.vercel.app)
+  [![Stars](https://img.shields.io/github/stars/mrdigitalmonk/MonkBilling?style=for-the-badge&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/MonkBilling)
+
+- 🔳 **MonkQR** — UPI QR poster maker, download, share, print
+  <p align="center"><a href="https://monk-qr.vercel.app"><img src="assets/product-qr.svg" width="100%" alt="MonkQR — live"/></a></p>
+  [![Open Live](https://img.shields.io/badge/▶_OPEN_LIVE-16a34a?style=for-the-badge&labelColor=05040A)](https://monk-qr.vercel.app)
+  [![Stars](https://img.shields.io/github/stars/mrdigitalmonk/Monk-QR?style=for-the-badge&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/Monk-QR)
+
+- 🐧 **MONK OS** — Real Linux in your browser, kernel 6.8, BusyBox shell
+  <p align="center"><a href="https://monk-os-eight.vercel.app"><img src="assets/product-os.svg" width="100%" alt="MONK OS — live"/></a></p>
+  [![Open Live](https://img.shields.io/badge/▶_OPEN_LIVE-16a34a?style=for-the-badge&labelColor=05040A)](https://monk-os-eight.vercel.app)
+  [![Stars](https://img.shields.io/github/stars/mrdigitalmonk/Monk-OS?style=for-the-badge&color=C6FF00&labelColor=05040A)](https://github.com/mrdigitalmonk/Monk-OS)
+
+**Also exploring:** ⌨️ RD Keyboard *(in development)* · 🧠 DataGen · 🎭 GhostMask · 🛰️ MonkRecon (OSINT research) · 🤖 TeleMonk (Telegram bots)
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -146,8 +185,10 @@ My interactive 3D portfolio universe: fiery solar system, cyber intelligence lab
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mrdigitalmonk&show_icons=true&hide_border=true&bg_color=05040A&title_color=00E5FF&icon_color=FF2BD6&text_color=F5F3FF&ring_color=6D28D9" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrdigitalmonk&layout=compact&hide_border=true&bg_color=05040A&title_color=00E5FF&text_color=F5F3FF" alt="Top languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mrdigitalmonk&theme=2077" alt="Profile details" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mrdigitalmonk&show_icons=true&hide_border=true&bg_color=05040A&title_color=00E5FF&icon_color=FF2BD6&text_color=F5F3FF&ring_color=6D28D9&cache_seconds=1800" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrdigitalmonk&layout=compact&hide_border=true&bg_color=05040A&title_color=00E5FF&text_color=F5F3FF&cache_seconds=1800" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=mrdigitalmonk&hide_border=true&background=05040A&ring=FF2BD6&fire=C6FF00&currStreakLabel=00E5FF&sideLabels=F5F3FF&dates=8491A5" alt="GitHub streak" />
 
