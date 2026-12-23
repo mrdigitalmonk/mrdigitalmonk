@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=mrdigitalmonk&label=PROFILE%20VIEWS&color=6D28D9&style=for-the-badge" alt="Profile Views" />
+<img height="28" src="https://komarev.com/ghpvc/?style=for-the-badge&color=6D28D9&label=PROFILE%20VIEWS&username=mrdigitalmonk" alt="Profile Views" />
 <img src="https://img.shields.io/github/stars/mrdigitalmonk?style=for-the-badge&color=C6FF00&label=Total%20Stars&labelColor=05040A&cacheSeconds=3600" alt="Total Stars" />
 <img src="https://img.shields.io/github/followers/mrdigitalmonk?style=for-the-badge&color=FF2BD6&labelColor=05040A&cacheSeconds=3600" alt="Followers" />
 </p>
