@@ -11,8 +11,8 @@
 
 <p align="center">
 <img height="28" src="https://komarev.com/ghpvc/?style=for-the-badge&color=6D28D9&label=PROFILE%20VIEWS&username=mrdigitalmonk" alt="Profile Views" />
-<img src="https://img.shields.io/github/stars/mrdigitalmonk?style=for-the-badge&color=C6FF00&label=Total%20Stars&labelColor=05040A&cacheSeconds=3600" alt="Total Stars" />
-<img src="https://img.shields.io/github/followers/mrdigitalmonk?style=for-the-badge&color=FF2BD6&labelColor=05040A&cacheSeconds=3600" alt="Followers" />
+<img src="assets/badges/total-stars.svg" alt="Total Stars" />
+<img src="assets/badges/followers.svg" alt="Followers" />
 </p>
 
 </div>
@@ -39,7 +39,7 @@
 | 🧾 **MonkBills** | GST billing for small shops | <a href="https://monk-bills.vercel.app"><img loading="lazy" decoding="async" width="150" src="assets/badges/open-live-16a34a-ftb.svg" alt="Open Live" /></a> |
 | 🔳 **MonkQR** | UPI QR poster maker | <a href="https://monk-qr.vercel.app"><img loading="lazy" decoding="async" width="150" src="assets/badges/open-live-16a34a-ftb.svg" alt="Open Live" /></a> |
 | 🐧 **MONK OS** | Real Linux in your browser | <a href="https://monk-os-eight.vercel.app"><img loading="lazy" decoding="async" width="150" src="assets/badges/open-live-16a34a-ftb.svg" alt="Open Live" /></a> |
-| 👻 **GhostFrame** | File integrity & metadata inspector CLI | <a href="https://github.com/mrdigitalmonk/Monk-Ghost-Frame"><img width="110" loading="lazy" decoding="async" src="https://img.shields.io/github/stars/mrdigitalmonk/Monk-Ghost-Frame?style=flat-square&color=C6FF00&labelColor=05040A&cacheSeconds=3600" alt="Stars" /></a> |
+| 👻 **GhostFrame** | File integrity & metadata inspector CLI | <a href="https://github.com/mrdigitalmonk/Monk-Ghost-Frame"><img width="110" loading="lazy" decoding="async" src="assets/badges/stars-flat.svg" alt="Stars" /></a> |
 
 ### 🔭 Exploring
 
@@ -70,7 +70,7 @@ Live Delhi DTC bus tracking — satellite map, real-road route, next-stop arriva
 `Live Tracking` `Satellite Map` `Delhi`
 
 <a href="https://monk-dtc-track.vercel.app"><img loading="lazy" decoding="async" src="assets/badges/open-live-16a34a-flat.svg" alt="Live" /></a>
-<a href="https://github.com/mrdigitalmonk/Monk-DTC-Track"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/mrdigitalmonk/Monk-DTC-Track?style=flat-square&color=C6FF00&labelColor=05040A&cacheSeconds=3600" alt="Stars" /></a>
+<a href="https://github.com/mrdigitalmonk/Monk-DTC-Track"><img loading="lazy" decoding="async" src="assets/badges/stars-flat.svg" alt="Stars" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -81,7 +81,7 @@ GST billing for small shops — professional invoices, UPI QR, PDF download and 
 `GST Billing` `Invoice` `UPI QR`
 
 <a href="https://monk-bills.vercel.app"><img loading="lazy" decoding="async" src="assets/badges/open-live-16a34a-flat.svg" alt="Live" /></a>
-<a href="https://github.com/mrdigitalmonk/MonkBilling"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/mrdigitalmonk/MonkBilling?style=flat-square&color=C6FF00&labelColor=05040A&cacheSeconds=3600" alt="Stars" /></a>
+<a href="https://github.com/mrdigitalmonk/MonkBilling"><img loading="lazy" decoding="async" src="assets/badges/stars-flat.svg" alt="Stars" /></a>
 
 </td>
 </tr>
@@ -94,7 +94,7 @@ UPI QR poster maker — themed payment posters for shops and creators, ready to 
 `UPI` `QR Poster` `Payments`
 
 <a href="https://monk-qr.vercel.app"><img loading="lazy" decoding="async" src="assets/badges/open-live-16a34a-flat.svg" alt="Live" /></a>
-<a href="https://github.com/mrdigitalmonk/Monk-QR"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/mrdigitalmonk/Monk-QR?style=flat-square&color=C6FF00&labelColor=05040A&cacheSeconds=3600" alt="Stars" /></a>
+<a href="https://github.com/mrdigitalmonk/Monk-QR"><img loading="lazy" decoding="async" src="assets/badges/stars-flat.svg" alt="Stars" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -105,7 +105,7 @@ Real Linux in your browser — kernel 6.8 + BusyBox shell running live, no insta
 `Linux` `WebAssembly` `Terminal`
 
 <a href="https://monk-os-eight.vercel.app"><img loading="lazy" decoding="async" src="assets/badges/open-live-16a34a-flat.svg" alt="Live" /></a>
-<a href="https://github.com/mrdigitalmonk/Monk-OS"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/mrdigitalmonk/Monk-OS?style=flat-square&color=C6FF00&labelColor=05040A&cacheSeconds=3600" alt="Stars" /></a>
+<a href="https://github.com/mrdigitalmonk/Monk-OS"><img loading="lazy" decoding="async" src="assets/badges/stars-flat.svg" alt="Stars" /></a>
 
 </td>
 </tr>
@@ -117,7 +117,7 @@ File integrity & metadata inspector — SHA-256 hashing, magic-byte signature ch
 
 `Python` `CLI` `Open Source` `MIT`
 
-<a href="https://github.com/mrdigitalmonk/Monk-Ghost-Frame"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/mrdigitalmonk/Monk-Ghost-Frame?style=flat-square&color=C6FF00&labelColor=05040A&cacheSeconds=3600" alt="Stars" /></a>
+<a href="https://github.com/mrdigitalmonk/Monk-Ghost-Frame"><img loading="lazy" decoding="async" src="assets/badges/stars-flat.svg" alt="Stars" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -140,7 +140,7 @@ My interactive 3D portfolio universe: fiery solar system, cyber intelligence lab
 <p align="center"><a href="https://monk-dtc-track.vercel.app"><img loading="lazy" decoding="async" src="assets/product-dtc.svg" width="100%" alt="MONK DTC TRACK — live"/></a></p>
 <p align="center">
 <a href="https://monk-dtc-track.vercel.app"><img loading="lazy" decoding="async" src="assets/badges/open-live-16a34a-ftb.svg" alt="Open Live" /></a>
-<a href="https://github.com/mrdigitalmonk/Monk-DTC-Track"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/mrdigitalmonk/Monk-DTC-Track?style=for-the-badge&color=C6FF00&labelColor=05040A&cacheSeconds=3600" alt="Stars" /></a>
+<a href="https://github.com/mrdigitalmonk/Monk-DTC-Track"><img loading="lazy" decoding="async" src="assets/badges/stars-ftb.svg" alt="Stars" /></a>
 </p>
 
 - 🧾 **MonkBills** — GST billing for small shops, invoice, UPI QR, PDF
@@ -148,7 +148,7 @@ My interactive 3D portfolio universe: fiery solar system, cyber intelligence lab
 <p align="center"><a href="https://monk-bills.vercel.app"><img loading="lazy" decoding="async" src="assets/product-bills.svg" width="100%" alt="MonkBills — live"/></a></p>
 <p align="center">
 <a href="https://monk-bills.vercel.app"><img loading="lazy" decoding="async" src="assets/badges/open-live-16a34a-ftb.svg" alt="Open Live" /></a>
-<a href="https://github.com/mrdigitalmonk/MonkBilling"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/mrdigitalmonk/MonkBilling?style=for-the-badge&color=C6FF00&labelColor=05040A&cacheSeconds=3600" alt="Stars" /></a>
+<a href="https://github.com/mrdigitalmonk/MonkBilling"><img loading="lazy" decoding="async" src="assets/badges/stars-ftb.svg" alt="Stars" /></a>
 </p>
 
 - 🔳 **MonkQR** — UPI QR poster maker, download, share, print
@@ -156,7 +156,7 @@ My interactive 3D portfolio universe: fiery solar system, cyber intelligence lab
 <p align="center"><a href="https://monk-qr.vercel.app"><img loading="lazy" decoding="async" src="assets/product-qr.svg" width="100%" alt="MonkQR — live"/></a></p>
 <p align="center">
 <a href="https://monk-qr.vercel.app"><img loading="lazy" decoding="async" src="assets/badges/open-live-16a34a-ftb.svg" alt="Open Live" /></a>
-<a href="https://github.com/mrdigitalmonk/Monk-QR"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/mrdigitalmonk/Monk-QR?style=for-the-badge&color=C6FF00&labelColor=05040A&cacheSeconds=3600" alt="Stars" /></a>
+<a href="https://github.com/mrdigitalmonk/Monk-QR"><img loading="lazy" decoding="async" src="assets/badges/stars-ftb.svg" alt="Stars" /></a>
 </p>
 
 - 🐧 **MONK OS** — Real Linux in your browser, kernel 6.8, BusyBox shell
@@ -164,7 +164,7 @@ My interactive 3D portfolio universe: fiery solar system, cyber intelligence lab
 <p align="center"><a href="https://monk-os-eight.vercel.app"><img loading="lazy" decoding="async" src="assets/product-os.svg" width="100%" alt="MONK OS — live"/></a></p>
 <p align="center">
 <a href="https://monk-os-eight.vercel.app"><img loading="lazy" decoding="async" src="assets/badges/open-live-16a34a-ftb.svg" alt="Open Live" /></a>
-<a href="https://github.com/mrdigitalmonk/Monk-OS"><img loading="lazy" decoding="async" src="https://img.shields.io/github/stars/mrdigitalmonk/Monk-OS?style=for-the-badge&color=C6FF00&labelColor=05040A&cacheSeconds=3600" alt="Stars" /></a>
+<a href="https://github.com/mrdigitalmonk/Monk-OS"><img loading="lazy" decoding="async" src="assets/badges/stars-ftb.svg" alt="Stars" /></a>
 </p>
 
 **Also exploring:** ⌨️ RD Keyboard *(in development)* · 🧠 DataGen · 🎭 GhostMask · 🛰️ MonkRecon (OSINT research) · 🤖 TeleMonk (Telegram bots)
