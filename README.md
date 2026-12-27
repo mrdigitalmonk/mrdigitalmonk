@@ -23,7 +23,7 @@
 
 <img src="assets/about.svg" width="100%" alt="About Ritik Jha — Digital Monk identity card" />
 
-**Ritik Jha — Digital Monk.** Independent developer from Delhi building with whatever is available: Android apps, Python automation, AI-powered tools and cybersecurity research experiments.
+**Ritik Jha — Digital Monk.** Independent developer building with whatever is available: Android apps, Python automation, AI-powered tools and cybersecurity research experiments.
 
 > *I don't believe in limitations imposed by resources. I believe in learning, experimenting and building with whatever is available.*
 >
