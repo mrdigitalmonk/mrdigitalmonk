@@ -203,10 +203,10 @@ My interactive 3D portfolio universe: fiery solar system, cyber intelligence lab
 
 <img loading="lazy" decoding="async" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mrdigitalmonk&theme=2077" alt="Profile details" />
 
-<img loading="lazy" decoding="async" height="170" src="https://github-readme-stats.vercel.app/api?username=mrdigitalmonk&show_icons=true&hide_border=true&bg_color=05040A&title_color=00E5FF&icon_color=FF2BD6&text_color=F5F3FF&ring_color=6D28D9&cache_seconds=43200" alt="GitHub stats" />
-<img loading="lazy" decoding="async" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrdigitalmonk&layout=compact&hide_border=true&bg_color=05040A&title_color=00E5FF&text_color=F5F3FF&cache_seconds=43200" alt="Top languages" />
+<img loading="lazy" decoding="async" height="170" src="assets/stats-card.svg" alt="GitHub stats" />
+<img loading="lazy" decoding="async" height="170" src="assets/top-languages-card.svg" alt="Top languages" />
 
-<img loading="lazy" decoding="async" src="https://streak-stats.demolab.com?user=mrdigitalmonk&hide_border=true&background=05040A&ring=FF2BD6&fire=C6FF00&currStreakLabel=00E5FF&sideLabels=F5F3FF&dates=8491A5" alt="GitHub streak" />
+<img loading="lazy" decoding="async" src="assets/streak-card.svg" alt="GitHub streak" />
 
 <img loading="lazy" decoding="async" src="https://github-trophies.vercel.app/?username=mrdigitalmonk&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub trophies" />
 
