@@ -40,6 +40,8 @@
 | 🔳 **MonkQR** | UPI QR poster maker | <a href="https://monk-qr.vercel.app"><img loading="lazy" decoding="async" width="150" src="assets/badges/open-live-16a34a-ftb.svg" alt="Open Live" /></a> |
 | 🐧 **MONK OS** | Real Linux in your browser | <a href="https://monk-os-eight.vercel.app"><img loading="lazy" decoding="async" width="150" src="assets/badges/open-live-16a34a-ftb.svg" alt="Open Live" /></a> |
 | 👻 **GhostFrame** | File integrity & metadata inspector CLI | <a href="https://github.com/mrdigitalmonk/Monk-Ghost-Frame"><img width="110" loading="lazy" decoding="async" src="assets/badges/stars-flat.svg" alt="Stars" /></a> |
+| 🍽️ **MonkQRMenu** | QR restaurant ordering with live menu & Telegram counter | <a href="https://github.com/mrdigitalmonk/MonkQRMenu"><img loading="lazy" decoding="async" width="150" src="assets/badges/open-live-16a34a-ftb.svg" alt="Open Live" /></a> |
+| 🪪 **MonkCard** | Link in bio + QR visiting card | <a href="https://github.com/mrdigitalmonk/MonkCard"><img loading="lazy" decoding="async" width="150" src="assets/badges/open-live-16a34a-ftb.svg" alt="Open Live" /></a> |
 
 ### 🔭 Exploring
 
