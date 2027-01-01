@@ -21,7 +21,7 @@
 
 ## 🧘 About — Who Am I
 
-<img src="assets/about.svg" width="100%" alt="About Ritik Jha — Digital Monk identity card" />
+<img decoding="async" src="assets/about.svg" width="100%" alt="About Ritik Jha — Digital Monk identity card" />
 
 **Ritik Jha — Digital Monk.** Independent developer from Delhi building with whatever is available: Android apps, Python automation, AI-powered tools and cybersecurity research experiments.
 
